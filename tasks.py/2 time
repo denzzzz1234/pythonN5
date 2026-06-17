@@ -1,0 +1,4 @@
+
+loopNo = int(input()) 
+for counter in range( 20 loopNo): 
+
